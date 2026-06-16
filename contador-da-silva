@@ -1,0 +1,22 @@
+#include <stdio.h>
+
+int main() {
+
+    char algo[50];
+    int contador = 0;
+    
+    do {
+        
+        printf("Digite algo: ");
+        scanf("%49s", algo);
+        contador++;
+        
+        printf("quantidade: %d \n", contador);
+        
+    }
+    
+    while (contador < 10);
+    
+    return 0;
+    
+}
